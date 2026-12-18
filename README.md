@@ -94,6 +94,9 @@
  <img width="279" height="254" alt="image" src="https://github.com/user-attachments/assets/3d021bd1-1951-41ca-92c0-c4670b42f641" />
  </details>
 
+<details>
+<summary>Nominations</summary>
+
 <p>
 <a href="https://github.com/pt-hall-of-media">PT Hall of media</a>
 <a href="https://github.com/pt-walk-of-fame">PT Walk of fame</a>
@@ -108,4 +111,4 @@
 <a href="https://github.com/PT-OF-CHRISTMAS">PT OF CHRISTMAS</a>
 <a href="https://github.com/pt-fandom">Pt fandom</a>
 </p>
- 
+</details>
