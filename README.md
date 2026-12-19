@@ -104,11 +104,12 @@
 <a href="https://github.com/title-town">Title-town</a>
 <a href="https://github.com/Ponytowns-rewards">Ponytown's Rewards</a>
 <a href="https://github.com/pt-ship-nominations">Pt ship nominations</a>
-<a href="https://github.com/pt-everypony">Pt Everypony</a>
+<a href="https://github.com/pt-everypony">PT Everypony</a>
 <a href="https://github.com/piddlesjet">Piddlesjet</a>
 <a href="https://github.com/cosplaytown">CosplayTown</a>
 <a href="https://github.com/THE-TEMPIST">NO[LI]MINATIONS</a>
 <a href="https://github.com/PT-OF-CHRISTMAS">PT OF CHRISTMAS</a>
-<a href="https://github.com/pt-fandom">Pt fandom</a>
+<a href="https://github.com/pt-fandom">PT fandom</a>
+<a href="https://github.com/Bunny-town">Bunnytown</a>
 </p>
 </details>
