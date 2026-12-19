@@ -7,7 +7,7 @@
 <img width="120" height="120" alt="pony-town-M-L Lawrie - BS COS - F_O-dance-lie-padded-10x" src="https://github.com/user-attachments/assets/59cf71fa-3f25-4480-91f7-1d255026f082" />
 
 
-.˚❆ .˚ Color my <a href="https://colormytree.me/2026/01KBA0SW5404Y9Y3FKK5VCBSYQ">tree</a> <img width="31" height="30" alt="image" src="https://github.com/user-attachments/assets/6445a381-f34e-45d5-8fe4-f68a3672325b" />
+.˚❆ .˚ Color my <a href="https://colormytree.me/2026/01KBA0SW5404Y9Y3FKK5VCBSYQ">tree</a> <img width="29" height="30" alt="image" src="https://static.wikia.nocookie.net/brawlstars/images/3/33/Glitch_Larry_%26_Lawrie-pfp.png/revision/latest?cb=20240422205930" />
 
 
 <img width="1125" height="720" alt="lawree" src="https://github.com/user-attachments/assets/95cc2942-fb0d-4c04-aad0-5b4c07b86e11" />
@@ -95,7 +95,7 @@
  </details>
 
 <details>
-<summary>Nominations</summary>
+<summary>Nominations <img width="29" height="30" alt="Untitled182_20261219101529" src="https://github.com/user-attachments/assets/557b7d64-2262-4749-bfab-52bc82a5de30" /></summary>
 
 <p>
 <a href="https://github.com/pt-hall-of-media">PT Hall of media</a>
