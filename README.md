@@ -111,6 +111,7 @@
 <a href="https://github.com/PT-OF-CHRISTMAS">PT OF CHRISTMAS</a>
 <a href="https://github.com/pt-fandom">PT fandom</a>
 <a href="https://github.com/Bunny-town">Bunnytown</a>
-<a href=https://github.com/Knox-Event">Knox Event</a>
+<a href="https://github.com/Knox-Event">Knox Event</a>
+<a href="https://github.com/SPECTERS-PUPPETS">SPECTER'S PUPPETS</a>
 </p>
 </details>
