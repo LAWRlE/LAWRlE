@@ -46,7 +46,7 @@
 <details>
  <summary>PONY TOWN <img width="32" height="30" alt="image" src="https://github.com/user-attachments/assets/bf4740c4-1399-4d0c-b531-ad6f6a41c1e1" /></summary>
   <p>I am mostly Offtab/AFK and sometimes have public chat bubbles OFF, so please w2i. And even then please expect slow/late responses.</p>
-  <p>I am usually at the Brawl Stars area with my friends/party and occasionally outside the Bakery.</p>
+  <p>I am mostly seen at the Brawl Stars area, outside/near Bakery, or just wandering with my friends.</p>
   <p>C+H heavily encouraged, even if not stated! I love cudpiles and cuds <3 but do ask if I'm with friends. C+H+K is welcome aswell.</p>
   <p>Do not cover my pony at all if it's not for cuddle purposes, unless you're my friend.</p>
   <p>I do not ship Lawrie with anyone else, ships DNI whenever I'm using my Lawrie skin, ESPECIALLY melolawrie i will jump you. (unless friend or as a joke, and even then please IWEC.)</p>
@@ -61,7 +61,6 @@
  <p>I occasionally make kys/kms jokes with people I'm comfortable with, please lmk if you're uncomfy with that so I don't use them around you!</p>
  <p>I'm a pretty understanding person so please let me know if im bothering you or making you uncomfortable in any way.</p>
  <p>I lack sympathy, please try not to vent/rant to me as I am not good with this stuff (unless friends, ill try my best.)</p>
-  <p>I am not comfortable with insults, even if as a joke, unless you're my friend.</p>
   <p>Me typing in lowercase is mostly a typing quirk, not me trying to be dry or rude towards you.</p>
   <p>I may come off as awkward towards people I just met, but I promise I am very nice once you get to know me <3</p>
   <p>I am not a good responder, but I love listening to other people talk.</p>
